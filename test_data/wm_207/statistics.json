@@ -1,0 +1,73 @@
+{
+    "resultCode": "0",
+    "programsCounter": 279,
+    "mostUsedPrograms": [
+        {
+            "programName": "ECO_40_60_NEW_ENERGY_LABEL",
+            "prPosition": "3",
+            "prCode": "42",
+            "programType": null,
+            "count": 111
+        },
+        {
+            "programName": "RESISTANT_COTTON",
+            "prPosition": "2",
+            "prCode": "1",
+            "programType": null,
+            "count": 91
+        },
+        {
+            "programName": "ALL_IN_ONE_59",
+            "prPosition": "14",
+            "prCode": "12",
+            "programType": null,
+            "count": 28
+        },
+        {
+            "programName": "DRAIN_SPIN",
+            "prPosition": "7",
+            "prCode": "2",
+            "programType": null,
+            "count": 11
+        },
+        {
+            "programName": "CARE_14",
+            "prPosition": "13",
+            "prCode": "9",
+            "programType": null,
+            "count": 9
+        }
+    ],
+    "temperatureUsage": {
+        "temp0to30": 55,
+        "temp40": 11,
+        "temp60to90": 34
+    },
+    "loadingPercentage": [
+        {
+            "max": "7",
+            "date": "1970-01-01T00:00:00.0Z",
+            "current": "4.9"
+        },
+        {
+            "max": "7",
+            "date": "1970-01-01T00:00:00.0Z",
+            "current": "1.96"
+        },
+        {
+            "max": "7",
+            "date": "1970-01-01T00:00:00.0Z",
+            "current": "5.88"
+        },
+        {
+            "max": "7",
+            "date": "1970-01-01T00:00:00.0Z",
+            "current": "0"
+        },
+        {
+            "max": "7",
+            "date": "1970-01-01T00:00:00.0Z",
+            "current": "3.43"
+        }
+    ]
+}

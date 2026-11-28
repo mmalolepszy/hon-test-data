@@ -1,0 +1,22 @@
+{
+    "resultCode": "0",
+    "filterCleaning": {
+        "tot": 110,
+        "count": 163,
+        "remaining": -53,
+        "percentage": 148
+    },
+    "drumCleaning": {
+        "tot": 110,
+        "count": 389,
+        "remaining": -279,
+        "percentage": 354
+    },
+    "drawerCleaning": {
+        "tot": 110,
+        "count": 163,
+        "remaining": -53,
+        "percentage": 148
+    },
+    "lastCheckup": "1970-01-01T00:00:00.0Z"
+}
