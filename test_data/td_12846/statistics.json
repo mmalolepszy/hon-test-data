@@ -1,0 +1,69 @@
+{
+    "resultCode": "0",
+    "programsCounter": 300,
+    "mostUsedPrograms": [
+        {
+            "count": 78,
+            "programType": "D",
+            "prCode": "1",
+            "prPosition": "2",
+            "programName": "PROGRAMS.TD.ECO"
+        },
+        {
+            "count": 76,
+            "programType": "D",
+            "prCode": "0",
+            "prPosition": "6",
+            "programName": "PROGRAMS.TD.SYNTHETICS"
+        },
+        {
+            "count": 19,
+            "programType": "D",
+            "prCode": "33",
+            "prPosition": "9",
+            "programName": "PROGRAMS.TD.ALL_IN_ONE"
+        },
+        {
+            "count": 16,
+            "programType": "D",
+            "prCode": "2",
+            "prPosition": "3",
+            "programName": "PROGRAMS.TD.IOT_DRY_BED_LINEN"
+        },
+        {
+            "count": 8,
+            "programType": "D",
+            "prCode": "0",
+            "prPosition": "13",
+            "programName": "PROGRAMS.TD.DELICATES"
+        }
+    ],
+    "temperatureUsage": {},
+    "loadingPercentage": [
+        {
+            "current": 0,
+            "date": "1970-01-01T00:00:00.0Z",
+            "max": 0
+        },
+        {
+            "current": 0,
+            "date": "1970-01-01T00:00:00.0Z",
+            "max": 0
+        },
+        {
+            "current": 0,
+            "date": "1970-01-01T00:00:00.0Z",
+            "max": 0
+        },
+        {
+            "current": 0,
+            "date": "1970-01-01T00:00:00.0Z",
+            "max": 0
+        },
+        {
+            "current": 0,
+            "date": "1970-01-01T00:00:00.0Z",
+            "max": 0
+        }
+    ]
+}
