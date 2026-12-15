@@ -1,0 +1,380 @@
+[
+    {
+        "PK": "xxxx#xx-xxxx-1:x11x11xx-1xxx-11x1-11x1-x111x1111111#xxx#xx-xx-xx-xx-xx-xx",
+        "SK_Secondary": "xxxXxxxxxx#1111-11-11X11:11:11.1X",
+        "command": {
+            "macAddress": "xx-xx-xx-xx-xx-xx",
+            "commandName": "startProgram",
+            "applianceOptions": {
+                "opt7": "extraRinse3",
+                "opt8": "acquaplus",
+                "opt3": "anticrease",
+                "opt4": "goodNight",
+                "opt5": "extraRinse1",
+                "opt6": "extraRinse2",
+                "opt1": "prewash",
+                "opt2": "hygiene"
+            },
+            "programName": "PROGRAMS.WM_WD.COLOUR_59",
+            "ancillaryParameters": {
+                "remoteActionable": "1",
+                "programType": "W+D+S",
+                "suggestedLoadW": "9",
+                "steamType": "S",
+                "remoteVisible": "1",
+                "programCluster": "[quick|traditional]",
+                "liquidDetergentDose": "3",
+                "energyLabel": "4",
+                "programFamily": "[dashboard]",
+                "ecoDelayStart": "0",
+                "tempContribution": "1"
+            },
+            "applianceType": "WM",
+            "attributes": {
+                "prStr": "Colorati 59'",
+                "channel": "mobileApp",
+                "energyLabel": "4",
+                "origin": "favouriteProgram"
+            },
+            "device": {
+                "appVersion": "2.22.6",
+                "deviceModel": "duchamp",
+                "osVersion": "35",
+                "mobileId": "111xx1xxx1x1111x",
+                "mobileOs": "android"
+            },
+            "parameters": {
+                "acquaplus": "0",
+                "dirtyLevel": "0",
+                "temp": "30",
+                "goodNight": "0",
+                "steamLevel": "0",
+                "anticrease": "0",
+                "prCode": "12",
+                "prewash": "0",
+                "prPosition": "13",
+                "extraRinse2": "0",
+                "extraRinse1": "0",
+                "spinSpeed": "1000",
+                "extraRinse3": "0",
+                "dryTime": "0",
+                "opt9": "0",
+                "hygiene": "0",
+                "delayTime": "90",
+                "lang": "1"
+            },
+            "transactionId": "xx-xx-xx-xx-xx-xx_1970-01-01T00:00:00.0Z",
+            "timestamp": "1970-01-01T00:00:00.0Z"
+        },
+        "lastUpdate": "1970-01-01T00:00:00.0Z",
+        "timestampAccepted": "1970-01-01T00:00:00.0Z",
+        "timestampExecuted": "1970-01-01T00:00:00.0Z",
+        "SK": "xxxXxxxxxx#xxxxxXxxxxxx#1111-11-11X11:11:11.1X"
+    },
+    {
+        "PK": "xxxx#xx-xxxx-1:x11x11xx-1xxx-11x1-11x1-x111x1111111#xxx#xx-xx-xx-xx-xx-xx",
+        "SK_Secondary": "xxxXxxxxxx#1111-11-11X11:11:11.1X",
+        "command": {
+            "macAddress": "xx-xx-xx-xx-xx-xx",
+            "commandName": "startProgram",
+            "applianceOptions": {
+                "opt7": "extraRinse3",
+                "opt8": "acquaplus",
+                "opt3": "anticrease",
+                "opt4": "goodNight",
+                "opt5": "extraRinse1",
+                "opt6": "extraRinse2",
+                "opt1": "prewash",
+                "opt2": "hygiene"
+            },
+            "programName": "PROGRAMS.WM_WD.INTENSIVE_40",
+            "ancillaryParameters": {
+                "remoteActionable": "1",
+                "programType": "W+D+S",
+                "suggestedLoadW": "6",
+                "remoteVisible": "1",
+                "programCluster": "health",
+                "liquidDetergentDose": "2",
+                "programIntensity": "intensiveWashing",
+                "energyLabel": "0",
+                "programFamily": "[hidden]",
+                "tempContribution": "0"
+            },
+            "applianceType": "WM",
+            "attributes": {
+                "prStr": "Intensivo 40\u00b0C",
+                "channel": "mobileApp",
+                "energyLabel": "0",
+                "origin": "lastProgram"
+            },
+            "device": {
+                "appVersion": "2.22.6",
+                "deviceModel": "houji",
+                "osVersion": "35",
+                "mobileId": "1x111xx1x1xx1xxx",
+                "mobileOs": "android"
+            },
+            "parameters": {
+                "acquaplus": "0",
+                "dirtyLevel": "3",
+                "temp": "40",
+                "goodNight": "0",
+                "steamLevel": "0",
+                "anticrease": "0",
+                "prCode": "14",
+                "prewash": "0",
+                "prPosition": "20",
+                "extraRinse2": "0",
+                "extraRinse1": "0",
+                "extraRinse3": "0",
+                "spinSpeed": "800",
+                "dryTime": "0",
+                "hygiene": "0",
+                "checkUpStatus": "0",
+                "autoSoftenerStatus": "0",
+                "delayTime": "0",
+                "lang": "1",
+                "autoDetergentStatus": "0",
+                "onOffStatus": "1"
+            },
+            "transactionId": "xx-xx-xx-xx-xx-xx_1970-01-01T00:00:00.0Z",
+            "timestamp": "1970-01-01T00:00:00.0Z"
+        },
+        "lastUpdate": "1970-01-01T00:00:00.0Z",
+        "timestampAccepted": "1970-01-01T00:00:00.0Z",
+        "timestampExecuted": "1970-01-01T00:00:00.0Z",
+        "SK": "xxxXxxxxxx#xxxxxXxxxxxx#1111-11-11X11:11:11.1X"
+    },
+    {
+        "PK": "xxxx#xx-xxxx-1:x11x11xx-1xxx-11x1-11x1-x111x1111111#xxx#xx-xx-xx-xx-xx-xx",
+        "SK_Secondary": "xxxXxxxxxx#1111-11-11X11:11:11.1X",
+        "command": {
+            "macAddress": "xx-xx-xx-xx-xx-xx",
+            "commandName": "startProgram",
+            "applianceOptions": {
+                "opt7": "extraRinse3",
+                "opt8": "acquaplus",
+                "opt3": "anticrease",
+                "opt4": "goodNight",
+                "opt5": "extraRinse1",
+                "opt6": "extraRinse2",
+                "opt1": "prewash",
+                "opt2": "hygiene"
+            },
+            "programName": "PROGRAMS.WM_WD.IOT_WASH_SUPER_SAVING",
+            "ancillaryParameters": {
+                "remoteActionable": "1",
+                "programType": "W+D",
+                "suggestedLoadW": "4.5",
+                "remoteVisible": "1",
+                "programCluster": "[quick|eco]",
+                "powderDetergentDose": "1",
+                "liquidDetergentDose": "1",
+                "energyLabel": "4",
+                "programFamily": "[download]",
+                "tempContribution": "0",
+                "programRules": {
+                    "dryLevel": {
+                        "dryOption": {
+                            "0": {
+                                "fixedValue": "0",
+                                "typology": "fixed"
+                            }
+                        }
+                    }
+                },
+                "suggestedLoadWD": "1"
+            },
+            "applianceType": "WM",
+            "attributes": {
+                "prStr": "Super Risparmio 49'",
+                "channel": "mobileApp",
+                "energyLabel": "4",
+                "origin": "lastProgram"
+            },
+            "device": {
+                "appVersion": "2.18.13",
+                "deviceModel": "houji",
+                "osVersion": "35",
+                "mobileId": "1x111xx1x1xx1xxx",
+                "mobileOs": "android"
+            },
+            "parameters": {
+                "acquaplus": "0",
+                "dirtyLevel": "3",
+                "temp": "30",
+                "goodNight": "0",
+                "steamLevel": "0",
+                "anticrease": "0",
+                "prCode": "11",
+                "prewash": "0",
+                "prPosition": "12",
+                "extraRinse2": "0",
+                "extraRinse1": "1",
+                "extraRinse3": "0",
+                "spinSpeed": "400",
+                "dryTime": "0",
+                "hygiene": "0",
+                "checkUpStatus": "0",
+                "autoSoftenerStatus": "0",
+                "delayTime": "0",
+                "lang": "1",
+                "autoDetergentStatus": "0",
+                "onOffStatus": "1"
+            },
+            "transactionId": "xx-xx-xx-xx-xx-xx_1970-01-01T00:00:00.0Z",
+            "timestamp": "1970-01-01T00:00:00.0Z"
+        },
+        "lastUpdate": "1970-01-01T00:00:00.0Z",
+        "timestampAccepted": "1970-01-01T00:00:00.0Z",
+        "timestampExecuted": "1970-01-01T00:00:00.0Z",
+        "SK": "xxxXxxxxxx#xxxxxXxxxxxx#1111-11-11X11:11:11.1X"
+    },
+    {
+        "PK": "xxxx#xx-xxxx-1:x11x11xx-1xxx-11x1-11x1-x111x1111111#xxx#xx-xx-xx-xx-xx-xx",
+        "SK_Secondary": "xxxXxxxxxx#1111-11-11X11:11:11.1X",
+        "command": {
+            "macAddress": "xx-xx-xx-xx-xx-xx",
+            "commandName": "startProgram",
+            "applianceOptions": {
+                "opt7": "extraRinse3",
+                "opt8": "acquaplus",
+                "opt3": "anticrease",
+                "opt4": "goodNight",
+                "opt5": "extraRinse1",
+                "opt6": "extraRinse2",
+                "opt1": "prewash",
+                "opt2": "hygiene"
+            },
+            "programName": "PROGRAMS.WM_WD.CARE_30",
+            "ancillaryParameters": {
+                "remoteActionable": "1",
+                "programType": "W+D",
+                "suggestedLoadW": "2.5",
+                "remoteVisible": "1",
+                "programCluster": "quick",
+                "liquidDetergentDose": "1",
+                "energyLabel": "4",
+                "programFamily": "[dashboard]",
+                "ecoDelayStart": "0",
+                "tempContribution": "0"
+            },
+            "applianceType": "WM",
+            "attributes": {
+                "prStr": "Rapid Care 30'",
+                "channel": "mobileApp",
+                "energyLabel": "4",
+                "origin": "standardProgram"
+            },
+            "device": {
+                "appVersion": "2.20.4",
+                "deviceModel": "duchamp",
+                "osVersion": "35",
+                "mobileId": "111xx1xxx1x1111x",
+                "mobileOs": "android"
+            },
+            "parameters": {
+                "acquaplus": "0",
+                "dirtyLevel": "2",
+                "temp": "30",
+                "goodNight": "0",
+                "steamLevel": "0",
+                "anticrease": "0",
+                "prCode": "10",
+                "prewash": "0",
+                "prPosition": "12",
+                "extraRinse2": "0",
+                "extraRinse1": "0",
+                "extraRinse3": "0",
+                "spinSpeed": "800",
+                "dryTime": "0",
+                "hygiene": "0",
+                "checkUpStatus": "0",
+                "delayTime": "120",
+                "lang": "1",
+                "onOffStatus": "1"
+            },
+            "transactionId": "xx-xx-xx-xx-xx-xx_1970-01-01T00:00:00.0Z",
+            "timestamp": "1970-01-01T00:00:00.0Z"
+        },
+        "lastUpdate": "1970-01-01T00:00:00.0Z",
+        "timestampAccepted": "1970-01-01T00:00:00.0Z",
+        "timestampExecuted": "1970-01-01T00:00:00.0Z",
+        "SK": "xxxXxxxxxx#xxxxxXxxxxxx#1111-11-11X11:11:11.1X"
+    },
+    {
+        "PK": "xxxx#xx-xxxx-1:x11x11xx-1xxx-11x1-11x1-x111x1111111#xxx#xx-xx-xx-xx-xx-xx",
+        "SK_Secondary": "xxxXxxxxxx#1111-11-11X11:11:11.1X",
+        "command": {
+            "macAddress": "xx-xx-xx-xx-xx-xx",
+            "commandName": "startProgram",
+            "applianceOptions": {
+                "opt7": "extraRinse3",
+                "opt8": "acquaplus",
+                "opt3": "anticrease",
+                "opt4": "goodNight",
+                "opt5": "extraRinse1",
+                "opt6": "extraRinse2",
+                "opt1": "prewash",
+                "opt2": "hygiene"
+            },
+            "programName": "PROGRAMS.WM_WD.HYGIENE_60",
+            "ancillaryParameters": {
+                "remoteActionable": "1",
+                "programType": "W+D",
+                "suggestedLoadW": "2.5",
+                "remoteVisible": "1",
+                "programCluster": "health",
+                "powderDetergentDose": "3",
+                "liquidDetergentDose": "3",
+                "programIntensity": "intensiveWashing",
+                "energyLabel": "0",
+                "programFamily": "[hidden]",
+                "tempContribution": "0"
+            },
+            "applianceType": "WM",
+            "attributes": {
+                "prStr": "Hygiene 60\u00b0C",
+                "channel": "mobileApp",
+                "energyLabel": "0",
+                "origin": "lastProgram"
+            },
+            "device": {
+                "appVersion": "2.18.12",
+                "deviceModel": "houji",
+                "osVersion": "35",
+                "mobileId": "1x111xx1x1xx1xxx",
+                "mobileOs": "android"
+            },
+            "parameters": {
+                "acquaplus": "0",
+                "dirtyLevel": "0",
+                "temp": "60",
+                "goodNight": "0",
+                "steamLevel": "0",
+                "anticrease": "0",
+                "prCode": "41",
+                "prewash": "0",
+                "prPosition": "19",
+                "extraRinse2": "0",
+                "extraRinse1": "0",
+                "extraRinse3": "0",
+                "spinSpeed": "1000",
+                "dryTime": "0",
+                "hygiene": "0",
+                "checkUpStatus": "0",
+                "autoSoftenerStatus": "0",
+                "delayTime": "0",
+                "lang": "1",
+                "autoDetergentStatus": "0",
+                "onOffStatus": "1"
+            },
+            "transactionId": "xx-xx-xx-xx-xx-xx_1970-01-01T00:00:00.0Z",
+            "timestamp": "1970-01-01T00:00:00.0Z"
+        },
+        "lastUpdate": "1970-01-01T00:00:00.0Z",
+        "timestampAccepted": "1970-01-01T00:00:00.0Z",
+        "timestampExecuted": "1970-01-01T00:00:00.0Z",
+        "SK": "xxxXxxxxxx#xxxxxXxxxxxx#1111-11-11X11:11:11.1X"
+    }
+]

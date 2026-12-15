@@ -1,0 +1,73 @@
+{
+    "resultCode": "0",
+    "programsCounter": 557,
+    "mostUsedPrograms": [
+        {
+            "count": 264,
+            "programType": "W+D+S",
+            "prCode": "12",
+            "prPosition": "13",
+            "programName": "PROGRAMS.WM_WD.COLOUR_59"
+        },
+        {
+            "count": 135,
+            "programType": "W+D",
+            "prCode": "11",
+            "prPosition": "12",
+            "programName": "PROGRAMS.WM_WD.CARE_44"
+        },
+        {
+            "count": 74,
+            "programType": "W+D",
+            "prCode": "10",
+            "prPosition": "12",
+            "programName": "PROGRAMS.WM_WD.CARE_30"
+        },
+        {
+            "count": 23,
+            "programType": "W+D",
+            "prCode": "9",
+            "prPosition": "12",
+            "programName": "PROGRAMS.WM_WD.CARE_14"
+        },
+        {
+            "count": 9,
+            "programType": "W+D+S",
+            "prCode": "13",
+            "prPosition": "16",
+            "programName": "PROGRAMS.WM_WD.RAPID_A_CLASS_60"
+        }
+    ],
+    "temperatureUsage": {
+        "temp0to30": 67,
+        "temp40": 31,
+        "temp60to90": 2
+    },
+    "loadingPercentage": [
+        {
+            "current": 0,
+            "date": "1970-01-01T00:00:00.0Z",
+            "max": 7
+        },
+        {
+            "current": 0,
+            "date": "1970-01-01T00:00:00.0Z",
+            "max": 7
+        },
+        {
+            "current": 0,
+            "date": "1970-01-01T00:00:00.0Z",
+            "max": 3
+        },
+        {
+            "current": 0,
+            "date": "1970-01-01T00:00:00.0Z",
+            "max": 7
+        },
+        {
+            "current": 0,
+            "date": "1970-01-01T00:00:00.0Z",
+            "max": 7
+        }
+    ]
+}
