@@ -1,0 +1,94 @@
+{
+  "PK": "xxxx#xx-xxxx-1:x1x111x1-xx1x-x1x1-x1x1-1xx1111x11x1",
+  "applianceId": "xx-xx-xx-xx-xx-xx#1970-01-01T00:00:00.0Z",
+  "applianceModelId": 16995,
+  "applianceStatus": 1,
+  "applianceTypeId": 8,
+  "applianceTypeName": "TD",
+  "attributes": [
+    {
+      "parName": "acuVersion",
+      "parValue": "0.0.0"
+    },
+    {
+      "parName": "chipset",
+      "parValue": "1"
+    },
+    {
+      "parName": "dictionaryId",
+      "parValue": "1060"
+    },
+    {
+      "parName": "eppParserSet",
+      "parValue": "1"
+    },
+    {
+      "parName": "fwLabel",
+      "parValue": "iotfw_epp_ulg"
+    },
+    {
+      "parName": "idfVersion",
+      "parValue": "4.4.5"
+    },
+    {
+      "parName": "kernelVersion",
+      "parValue": "10.4.3"
+    },
+    {
+      "parName": "lang",
+      "parValue": "it-IT"
+    },
+    {
+      "parName": "uiVersion",
+      "parValue": "25.12.18"
+    }
+  ],
+  "brand": "haier",
+  "code": "XX1X11X1111",
+  "connectivity": "wifi|ble",
+  "coords": {
+    "lat": 11.11111111111111,
+    "lng": 1.1111111111111112
+  },
+  "defaultWarrantyYears": 2,
+  "eepromId": 41,
+  "eepromName": "no_eeprom",
+  "enrollmentDate": "1970-01-01T00:00:00.0Z",
+  "firstEnrollment": true,
+  "firstEnrollmentTBC": true,
+  "fwVersion": "6.14.0",
+  "id": 16995,
+  "lastUpdate": "1970-01-01T00:00:00.0Z",
+  "macAddress": "xx-xx-xx-xx-xx-xx",
+  "modelName": "HD90-C33657U1",
+  "oemAppId": "hOn",
+  "purchaseDate": "1970-01-01T00:00:00.0Z",
+  "serialNumber": "XX1X11X11111XX1X1111",
+  "series": "g5",
+  "sfPersonAccountId": "xxxxxxxxxxxxxxxxxx",
+  "structure": "heatpump",
+  "SK": "xxx#xx-xx-xx-xx-xx-xx",
+  "sections": {
+    "quickPair_enabled": false,
+    "snap_and_dry": true,
+    "statistics_td_smart_ai": false,
+    "statistics_td_eco_delay": true,
+    "statistics_td_instant_consumption": true,
+    "statistics_td_load_efficiency": true,
+    "statistics_td_programs_counter": true,
+    "statistics_td_most_used_programs": true,
+    "enable_water_tank_cleaning": true,
+    "enable_new_program_list": true,
+    "enable_new_program_detail": true,
+    "ecoDelayStart": true
+  },
+  "topics": {
+    "publish": [],
+    "subscribe": [
+      "$aws/events/presence/disconnected/xx-xx-xx-xx-xx-xx",
+      "$aws/events/presence/connected/xx-xx-xx-xx-xx-xx",
+      "haier/things/xx-xx-xx-xx-xx-xx/event/appliancestatus/update",
+      "haier/things/xx-xx-xx-xx-xx-xx/event/discovery/update"
+    ]
+  }
+}
