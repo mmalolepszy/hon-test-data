@@ -1,0 +1,353 @@
+[
+    {
+        "PK": "xxxx#xx-xxxx-1:x1x111x1-xxxx-x11x-xx11-x11x1x1x1111#xxx#xx-xx-xx-xx-xx-xx",
+        "SK_Secondary": "xxxXxxxxxx#1111-11-11X11:11:11.1X",
+        "command": {
+            "macAddress": "xx-xx-xx-xx-xx-xx",
+            "commandName": "startProgram",
+            "applianceOptions": {
+                "opt7": "extraRinse3",
+                "opt8": "acquaplus",
+                "opt3": "anticrease",
+                "opt4": "goodNight",
+                "opt5": "extraRinse1",
+                "opt6": "extraRinse2",
+                "opt1": "prewash",
+                "opt2": "hygiene"
+            },
+            "programName": "PROGRAMS.WM_WD.IOT_WASH_PETS_HAIR_REMOVAL",
+            "ancillaryParameters": {
+                "remoteActionable": "1",
+                "programType": "W+D+S",
+                "suggestedLoadW": "5",
+                "remoteVisible": "1",
+                "programCluster": "pets",
+                "powderDetergentDose": "2",
+                "liquidDetergentDose": "2",
+                "programIntensity": "intensiveWashing",
+                "energyLabel": "3",
+                "programFamily": "[download]",
+                "tempContribution": "1"
+            },
+            "applianceType": "WM",
+            "attributes": {
+                "channel": "mobileApp",
+                "origin": "standardProgram",
+                "energyLabel": "0"
+            },
+            "device": {
+                "appVersion": "2.27.9",
+                "deviceModel": "pyhOn",
+                "osVersion": 999,
+                "mobileId": "xxxxxxxxxxxx",
+                "mobileOs": "android"
+            },
+            "parameters": {
+                "acquaplus": "1",
+                "dirtyLevel": "2",
+                "temp": "40",
+                "goodNight": "0",
+                "anticrease": "0",
+                "prCode": "4",
+                "prewash": "1",
+                "extraRinse2": "0",
+                "prPosition": "6",
+                "extraRinse1": "1",
+                "extraRinse3": "0",
+                "spinSpeed": "1000",
+                "prStr": "PROGRAMS.WM_WD.IOT_WASH_PETS_HAIR_REMOVAL",
+                "hygiene": "0",
+                "checkUpStatus": "0",
+                "delayTime": "0",
+                "lang": "1",
+                "onOffStatus": "1"
+            },
+            "transactionId": "xx-xx-xx-xx-xx-xx_1970-01-01T00:00:00.0Z",
+            "timestamp": "1970-01-01T00:00:00.0Z"
+        },
+        "lastUpdate": "1970-01-01T00:00:00.0Z",
+        "timestampAccepted": "1970-01-01T00:00:00.0Z",
+        "timestampExecuted": "1970-01-01T00:00:00.0Z",
+        "SK": "xxxXxxxxxx#xxxxxXxxxxxx#1111-11-11X11:11:11.1X"
+    },
+    {
+        "PK": "xxxx#xx-xxxx-1:x1x111x1-xxxx-x11x-xx11-x11x1x1x1111#xxx#xx-xx-xx-xx-xx-xx",
+        "SK_Secondary": "xxxXxxxxxx#1111-11-11X11:11:11.1X",
+        "command": {
+            "macAddress": "xx-xx-xx-xx-xx-xx",
+            "commandName": "startProgram",
+            "applianceOptions": {
+                "opt7": "extraRinse3",
+                "opt8": "acquaplus",
+                "opt3": "anticrease",
+                "opt4": "goodNight",
+                "opt5": "extraRinse1",
+                "opt6": "extraRinse2",
+                "opt1": "prewash",
+                "opt2": "hygiene"
+            },
+            "programName": "PROGRAMS.WM_WD.RESISTANT_COTTON",
+            "ancillaryParameters": {
+                "remoteActionable": "1",
+                "programType": "W+D+S",
+                "suggestedLoadW": "10",
+                "remoteVisible": "1",
+                "programCluster": "traditional",
+                "powderDetergentDose": "4",
+                "liquidDetergentDose": "4",
+                "programIntensity": "intensiveWashing",
+                "energyLabel": "2",
+                "programFamily": "[dashboard]",
+                "tempContribution": "1"
+            },
+            "applianceType": "WM",
+            "attributes": {
+                "channel": "mobileApp",
+                "origin": "standardProgram",
+                "energyLabel": "0"
+            },
+            "device": {
+                "appVersion": "2.27.9",
+                "deviceModel": "pyhOn",
+                "osVersion": 999,
+                "mobileId": "xxxxxxxxxxxx",
+                "mobileOs": "android"
+            },
+            "parameters": {
+                "acquaplus": "1",
+                "dirtyLevel": "3",
+                "temp": "40",
+                "goodNight": "0",
+                "anticrease": "0",
+                "prCode": "11",
+                "prewash": "0",
+                "extraRinse2": "0",
+                "prPosition": "13",
+                "extraRinse1": "0",
+                "extraRinse3": "0",
+                "spinSpeed": "1000",
+                "prStr": "PROGRAMS.WM_WD.RESISTANT_COTTON",
+                "hygiene": "0",
+                "checkUpStatus": "0",
+                "delayTime": "0",
+                "lang": "1",
+                "onOffStatus": "1"
+            },
+            "transactionId": "xx-xx-xx-xx-xx-xx_1970-01-01T00:00:00.0Z",
+            "timestamp": "1970-01-01T00:00:00.0Z"
+        },
+        "lastUpdate": "1970-01-01T00:00:00.0Z",
+        "SK": "xxxXxxxxxx#xxxxxXxxxxxx#1111-11-11X11:11:11.1X"
+    },
+    {
+        "PK": "xxxx#xx-xxxx-1:x1x111x1-xxxx-x11x-xx11-x11x1x1x1111#xxx#xx-xx-xx-xx-xx-xx",
+        "SK_Secondary": "xxxXxxxxxx#1111-11-11X11:11:11.1X",
+        "command": {
+            "macAddress": "xx-xx-xx-xx-xx-xx",
+            "commandName": "startProgram",
+            "applianceOptions": {
+                "opt7": "extraRinse3",
+                "opt8": "acquaplus",
+                "opt3": "anticrease",
+                "opt4": "goodNight",
+                "opt5": "extraRinse1",
+                "opt6": "extraRinse2",
+                "opt1": "prewash",
+                "opt2": "hygiene"
+            },
+            "programName": "PROGRAMS.WM_WD.CARE_44",
+            "ancillaryParameters": {
+                "remoteActionable": "1",
+                "programType": "W+D",
+                "suggestedLoadW": "2.5",
+                "remoteVisible": "1",
+                "programCluster": "quick",
+                "liquidDetergentDose": "2",
+                "energyLabel": "4",
+                "programFamily": "[dashboard]",
+                "tempContribution": "0"
+            },
+            "applianceType": "WM",
+            "attributes": {
+                "prStr": "Rapid Care 44'",
+                "channel": "mobileApp",
+                "energyLabel": "4",
+                "origin": "standardProgram"
+            },
+            "device": {
+                "appVersion": "2.27.9",
+                "deviceModel": "caiman",
+                "osVersion": "37",
+                "mobileId": "x1x1x11xx11111x1",
+                "mobileOs": "android"
+            },
+            "parameters": {
+                "acquaplus": "1",
+                "dirtyLevel": "3",
+                "temp": "40",
+                "goodNight": "0",
+                "anticrease": "0",
+                "prCode": "11",
+                "prewash": "0",
+                "extraRinse2": "0",
+                "prPosition": "13",
+                "extraRinse1": "0",
+                "extraRinse3": "0",
+                "spinSpeed": "1000",
+                "hygiene": "0",
+                "checkUpStatus": "0",
+                "delayTime": "0",
+                "lang": "1",
+                "onOffStatus": "1"
+            },
+            "transactionId": "xx-xx-xx-xx-xx-xx_1970-01-01T00:00:00.0Z",
+            "timestamp": "1970-01-01T00:00:00.0Z"
+        },
+        "lastUpdate": "1970-01-01T00:00:00.0Z",
+        "timestampAccepted": "1970-01-01T00:00:00.0Z",
+        "timestampExecuted": "1970-01-01T00:00:00.0Z",
+        "SK": "xxxXxxxxxx#xxxxxXxxxxxx#1111-11-11X11:11:11.1X"
+    },
+    {
+        "PK": "xxxx#xx-xxxx-1:x1x111x1-xxxx-x11x-xx11-x11x1x1x1111#xxx#xx-xx-xx-xx-xx-xx",
+        "SK_Secondary": "xxxXxxxxxx#1111-11-11X11:11:11.1X",
+        "command": {
+            "macAddress": "xx-xx-xx-xx-xx-xx",
+            "commandName": "startProgram",
+            "applianceOptions": {
+                "opt7": "extraRinse3",
+                "opt8": "acquaplus",
+                "opt3": "anticrease",
+                "opt4": "goodNight",
+                "opt5": "extraRinse1",
+                "opt6": "extraRinse2",
+                "opt1": "prewash",
+                "opt2": "hygiene"
+            },
+            "programName": "PROGRAMS.WM_WD.IOT_WASH_PETS_HAIR_REMOVAL",
+            "ancillaryParameters": {
+                "remoteActionable": "1",
+                "programType": "W+D+S",
+                "suggestedLoadW": "5",
+                "remoteVisible": "1",
+                "programCluster": "pets",
+                "powderDetergentDose": "2",
+                "liquidDetergentDose": "2",
+                "programIntensity": "intensiveWashing",
+                "energyLabel": "0",
+                "programFamily": "[download]",
+                "tempContribution": "1"
+            },
+            "applianceType": "WM",
+            "attributes": {
+                "prStr": "Pets Hair Removal",
+                "channel": "mobileApp",
+                "energyLabel": "0",
+                "origin": "standardProgram"
+            },
+            "device": {
+                "appVersion": "2.27.9",
+                "deviceModel": "caiman",
+                "osVersion": "37",
+                "mobileId": "x1x1x11xx11111x1",
+                "mobileOs": "android"
+            },
+            "parameters": {
+                "acquaplus": "1",
+                "dirtyLevel": "2",
+                "temp": "40",
+                "goodNight": "0",
+                "anticrease": "0",
+                "prCode": "4",
+                "prewash": "1",
+                "extraRinse2": "0",
+                "prPosition": "6",
+                "extraRinse1": "1",
+                "extraRinse3": "0",
+                "spinSpeed": "1000",
+                "hygiene": "0",
+                "checkUpStatus": "0",
+                "delayTime": "0",
+                "lang": "1",
+                "onOffStatus": "1"
+            },
+            "transactionId": "xx-xx-xx-xx-xx-xx_1970-01-01T00:00:00.0Z",
+            "timestamp": "1970-01-01T00:00:00.0Z"
+        },
+        "lastUpdate": "1970-01-01T00:00:00.0Z",
+        "timestampAccepted": "1970-01-01T00:00:00.0Z",
+        "timestampExecuted": "1970-01-01T00:00:00.0Z",
+        "SK": "xxxXxxxxxx#xxxxxXxxxxxx#1111-11-11X11:11:11.1X"
+    },
+    {
+        "PK": "xxxx#xx-xxxx-1:x1x111x1-xxxx-x11x-xx11-x11x1x1x1111#xxx#xx-xx-xx-xx-xx-xx",
+        "SK_Secondary": "xxxXxxxxxx#1111-11-11X11:11:11.1X",
+        "command": {
+            "macAddress": "xx-xx-xx-xx-xx-xx",
+            "commandName": "startProgram",
+            "applianceOptions": {
+                "opt7": "extraRinse3",
+                "opt8": "acquaplus",
+                "opt3": "anticrease",
+                "opt4": "goodNight",
+                "opt5": "extraRinse1",
+                "opt6": "extraRinse2",
+                "opt1": "prewash",
+                "opt2": "hygiene"
+            },
+            "programName": "PROGRAMS.WM_WD.CARE_44",
+            "ancillaryParameters": {
+                "remoteActionable": "1",
+                "programType": "W+D",
+                "suggestedLoadW": "2.5",
+                "remoteVisible": "1",
+                "programCluster": "quick",
+                "liquidDetergentDose": "2",
+                "energyLabel": "4",
+                "programFamily": "[dashboard]",
+                "ecoDelayStart": "0",
+                "tempContribution": "0"
+            },
+            "applianceType": "WM",
+            "attributes": {
+                "prStr": "Rapid Care 44'",
+                "channel": "mobileApp",
+                "energyLabel": "4",
+                "origin": "standardProgram"
+            },
+            "device": {
+                "appVersion": "2.27.9",
+                "deviceModel": "caiman",
+                "osVersion": "37",
+                "mobileId": "x1x1x11xx11111x1",
+                "mobileOs": "android"
+            },
+            "parameters": {
+                "acquaplus": "1",
+                "dirtyLevel": "3",
+                "temp": "40",
+                "goodNight": "0",
+                "anticrease": "0",
+                "prCode": "11",
+                "prewash": "0",
+                "extraRinse2": "0",
+                "prPosition": "13",
+                "extraRinse1": "0",
+                "extraRinse3": "0",
+                "spinSpeed": "1000",
+                "prStr": "",
+                "hygiene": "0",
+                "checkUpStatus": "0",
+                "delayTime": "300",
+                "lang": "1",
+                "onOffStatus": "1"
+            },
+            "transactionId": "xx-xx-xx-xx-xx-xx_1970-01-01T00:00:00.0Z",
+            "timestamp": "1970-01-01T00:00:00.0Z"
+        },
+        "lastUpdate": "1970-01-01T00:00:00.0Z",
+        "timestampAccepted": "1970-01-01T00:00:00.0Z",
+        "timestampExecuted": "1970-01-01T00:00:00.0Z",
+        "SK": "xxxXxxxxxx#xxxxxXxxxxxx#1111-11-11X11:11:11.1X"
+    }
+]

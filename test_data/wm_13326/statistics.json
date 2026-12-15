@@ -1,0 +1,73 @@
+{
+    "resultCode": "0",
+    "programsCounter": 318,
+    "mostUsedPrograms": [
+        {
+            "programName": "CARE_44",
+            "prPosition": "13",
+            "prCode": "11",
+            "programType": null,
+            "count": 113
+        },
+        {
+            "programName": "SYNTHETIC_AND_COLOURED",
+            "prPosition": "6",
+            "prCode": "4",
+            "programType": null,
+            "count": 58
+        },
+        {
+            "programName": "RESISTANT_COTTON",
+            "prPosition": "2",
+            "prCode": "1",
+            "programType": null,
+            "count": 33
+        },
+        {
+            "programName": "DRAIN_SPIN",
+            "prPosition": "7",
+            "prCode": "2",
+            "programType": null,
+            "count": 21
+        },
+        {
+            "programName": "IOT_WASH_PETS_HAIR_REMOVAL",
+            "prPosition": "6",
+            "prCode": "4",
+            "programType": null,
+            "count": 15
+        }
+    ],
+    "temperatureUsage": {
+        "temp0to30": 27,
+        "temp40": 67,
+        "temp60to90": 6
+    },
+    "loadingPercentage": [
+        {
+            "max": "7",
+            "date": "1970-01-01T00:00:00.0Z",
+            "current": "0.98"
+        },
+        {
+            "max": "5",
+            "date": "1970-01-01T00:00:00.0Z",
+            "current": "5"
+        },
+        {
+            "max": "2",
+            "date": "1970-01-01T00:00:00.0Z",
+            "current": "0"
+        },
+        {
+            "max": "2.5",
+            "date": "1970-01-01T00:00:00.0Z",
+            "current": "0"
+        },
+        {
+            "max": "5",
+            "date": "1970-01-01T00:00:00.0Z",
+            "current": "5"
+        }
+    ]
+}
