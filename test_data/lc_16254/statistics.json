@@ -1,0 +1,16 @@
+{
+    "WM": {
+        "programsCounter": 0,
+        "mostUsedPrograms": [],
+        "temperatureUsage": {
+            "temp0to30": 0,
+            "temp40": 0
+        },
+        "loadingPercentage": []
+    },
+    "TD": {
+        "programsCounter": 0,
+        "mostUsedPrograms": [],
+        "loadingPercentage": []
+    }
+}
