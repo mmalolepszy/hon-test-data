@@ -1,0 +1,52 @@
+{
+  "resultCode": "0",
+  "programsCounter": 6,
+  "mostUsedPrograms": [
+    {
+      "programName": "HQD_SMART",
+      "prPosition": "0",
+      "prCode": "162",
+      "programType": null,
+      "count": 5
+    },
+    {
+      "programName": "HQD_AUTOCLEAN",
+      "prPosition": "0",
+      "prCode": "71",
+      "programType": null,
+      "count": 1
+    }
+  ],
+  "temperatureUsage": {
+    "temp0to30": 0,
+    "temp40": 67,
+    "temp60to90": 33
+  },
+  "loadingPercentage": [
+    {
+      "max": "0",
+      "date": "1970-01-01T00:00:00.0Z",
+      "current": "2"
+    },
+    {
+      "max": "0",
+      "date": "1970-01-01T00:00:00.0Z",
+      "current": "1"
+    },
+    {
+      "max": "0",
+      "date": "1970-01-01T00:00:00.0Z",
+      "current": "2"
+    },
+    {
+      "max": "0",
+      "date": "1970-01-01T00:00:00.0Z",
+      "current": "3"
+    },
+    {
+      "max": "0",
+      "date": "1970-01-01T00:00:00.0Z",
+      "current": "2"
+    }
+  ]
+}
