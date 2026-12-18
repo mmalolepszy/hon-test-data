@@ -1,0 +1,73 @@
+{
+    "resultCode": "0",
+    "programsCounter": 179,
+    "mostUsedPrograms": [
+        {
+            "count": 40,
+            "programType": "D",
+            "prCode": "16",
+            "prPosition": "2",
+            "programName": "PROGRAMS.DW.SMART_AI_SOIL"
+        },
+        {
+            "count": 9,
+            "programType": "D",
+            "prCode": "12",
+            "prPosition": "8",
+            "programName": "PROGRAMS.DW.PREWASH"
+        },
+        {
+            "count": 7,
+            "programType": "D",
+            "prCode": "10",
+            "prPosition": "7",
+            "programName": "PROGRAMS.DW.RAPID_59"
+        },
+        {
+            "count": 6,
+            "programType": "D",
+            "prCode": "29",
+            "prPosition": "13",
+            "programName": "PROGRAMS.DW.RAPID_35"
+        },
+        {
+            "count": 4,
+            "programType": "D",
+            "prCode": "22",
+            "prPosition": "10",
+            "programName": "PROGRAMS.DW.SILENT"
+        }
+    ],
+    "temperatureUsage": {
+        "temp45to55": 32,
+        "temp60to65": 68,
+        "temp70to75": 0
+    },
+    "loadingPercentage": [
+        {
+            "current": 0,
+            "date": "1970-01-01T00:00:00.0Z",
+            "max": 0
+        },
+        {
+            "current": 0,
+            "date": "1970-01-01T00:00:00.0Z",
+            "max": 0
+        },
+        {
+            "current": 0,
+            "date": "1970-01-01T00:00:00.0Z",
+            "max": 0
+        },
+        {
+            "current": 0,
+            "date": "1970-01-01T00:00:00.0Z",
+            "max": 0
+        },
+        {
+            "current": 0,
+            "date": "1970-01-01T00:00:00.0Z",
+            "max": 0
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "filterCleaning": {
+        "tot": 15,
+        "count": 28,
+        "remaining": -13,
+        "percentage": 187
+    },
+    "drawerCleaning": {
+        "tot": 100,
+        "count": 47,
+        "remaining": 53,
+        "percentage": 47
+    },
+    "drumCleaning": {
+        "tot": 100,
+        "count": 47,
+        "remaining": 53,
+        "percentage": 47
+    },
+    "sprayArmsCleaning": {
+        "tot": 100,
+        "count": 47,
+        "remaining": 53,
+        "percentage": 47
+    },
+    "tabs": 9468,
+    "lastCheckup": "1970-01-01T00:00:00.0Z"
+}
