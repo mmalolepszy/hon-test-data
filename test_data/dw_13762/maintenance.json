@@ -1,0 +1,28 @@
+{
+    "filterCleaning": {
+        "tot": 15,
+        "count": 1,
+        "remaining": 14,
+        "percentage": 7
+    },
+    "drawerCleaning": {
+        "tot": 100,
+        "count": 1,
+        "remaining": 99,
+        "percentage": 1
+    },
+    "drumCleaning": {
+        "tot": 100,
+        "count": 1,
+        "remaining": 99,
+        "percentage": 1
+    },
+    "sprayArmsCleaning": {
+        "tot": 100,
+        "count": 1,
+        "remaining": 99,
+        "percentage": 1
+    },
+    "tabs": 0,
+    "lastCheckup": null
+}

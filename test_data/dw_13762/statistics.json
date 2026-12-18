@@ -1,0 +1,25 @@
+{
+    "resultCode": "0",
+    "programsCounter": 1,
+    "mostUsedPrograms": [
+        {
+            "programName": "IOT_FAIRY_QUICK_CYCLE",
+            "prPosition": "6",
+            "prCode": "10",
+            "programType": null,
+            "count": 1
+        }
+    ],
+    "temperatureUsage": {
+        "temp45to55": 0,
+        "temp60to65": 100,
+        "temp70to75": 0
+    },
+    "loadingPercentage": [
+        {
+            "max": "0",
+            "date": "1970-01-01T00:00:00.0Z",
+            "current": "0"
+        }
+    ]
+}
