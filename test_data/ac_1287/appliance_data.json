@@ -1,0 +1,88 @@
+{
+    "PK": "xxxx#xx-xxxx-1:x1x111x1-xx11-xx11-1111-11x1x1x11111",
+    "SK_Secondary": "XX#xxxxXxxxx11#1111-11-11",
+    "applianceId": "xx-xx-xx-xx-xx-xx#1970-01-01T00:00:00.0Z",
+    "applianceModelId": 1287,
+    "applianceStatus": 1,
+    "applianceTypeId": 11,
+    "applianceTypeName": "AC",
+    "attributes": [
+        {
+            "parName": "acuVersion",
+            "parValue": "0.0.0"
+        },
+        {
+            "parName": "chipset",
+            "parValue": "1"
+        },
+        {
+            "parName": "dictionaryId",
+            "parValue": "274"
+        },
+        {
+            "parName": "eppParserSet",
+            "parValue": "1"
+        },
+        {
+            "parName": "fwLabel",
+            "parValue": "iotfw_epp_ulg"
+        },
+        {
+            "parName": "idfVersion",
+            "parValue": "4.4.5"
+        },
+        {
+            "parName": "kernelVersion",
+            "parValue": "10.4.3"
+        },
+        {
+            "parName": "lang",
+            "parValue": "it-IT"
+        },
+        {
+            "parName": "uiVersion",
+            "parValue": "06.26.00"
+        }
+    ],
+    "brand": "haier",
+    "code": "XXXXX1X1111",
+    "connectivity": "wifi|ble",
+    "coords": {
+        "lat": 11.11111111111111,
+        "lng": 11.111111111111111
+    },
+    "defaultWarrantyYears": 2,
+    "eepromId": 41,
+    "eepromName": "no_eeprom",
+    "enrollmentDate": "1970-01-01T00:00:00.0Z",
+    "firstEnrollment": false,
+    "firstEnrollmentTBC": false,
+    "fwVersion": "6.8.0",
+    "id": 1287,
+    "lastUpdate": "1970-01-01T00:00:00.0Z",
+    "macAddress": "xx-xx-xx-xx-xx-xx",
+    "modelName": "AS25XCAHRA",
+    "nickName": "Xxxxxxxxxxx XxxxXxxxxx",
+    "oemAppId": "hOn",
+    "purchaseDate": "1970-01-01T00:00:00.0Z",
+    "serialNumber": "XXXXX1X1111X1X1X1111",
+    "series": "x",
+    "sfPersonAccountId": "xxxxxxxxxxxxxxxxxx",
+    "unitConfiguration": "1to2",
+    "SK": "xxx#xx-xx-xx-xx-xx-xx",
+    "seriesVersion": "x",
+    "sections": {
+        "chatbot": true,
+        "double_pairing_hidden": true,
+        "epp_enabled": false
+    },
+    "topics": {
+        "publish": [],
+        "subscribe": [
+            "$aws/events/presence/disconnected/xx-xx-xx-xx-xx-xx",
+            "$aws/events/presence/connected/xx-xx-xx-xx-xx-xx",
+            "haier/things/xx-xx-xx-xx-xx-xx/event/appliancestatus/update",
+            "haier/things/xx-xx-xx-xx-xx-xx/event/discovery/update"
+        ]
+    }
+}
