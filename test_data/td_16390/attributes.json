@@ -1,0 +1,282 @@
+{
+    "resultCode": "0",
+    "shadow": {
+        "parameters": {
+            "transMode": {
+                "parNewVal": "0",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "diagEnabledModes": {
+                "parNewVal": "FF",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "statusSyncRate": {
+                "parNewVal": "1440",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "highTransRate": {
+                "parNewVal": "1",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "errors": {
+                "parNewVal": "00",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "debugEnabled": {
+                "parNewVal": "0",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "diagSamplingRate": {
+                "parNewVal": "10",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "stdTransRate": {
+                "parNewVal": "600",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "hybrid": {
+                "parNewVal": "0",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "prPosition": {
+                "parNewVal": "5",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "remainingTimeMM": {
+                "parNewVal": "0",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "dryingManager": {
+                "parNewVal": "1",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "bestIroning": {
+                "parNewVal": "0",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "prPhase": {
+                "parNewVal": "0",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "dryLevel": {
+                "parNewVal": "2",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "waterTankStatus": {
+                "parNewVal": "0",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "tumblingStatus": {
+                "parNewVal": "1",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "machMode": {
+                "parNewVal": "7",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "dryFilterStatus": {
+                "parNewVal": "1",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "checkUpStatus": {
+                "parNewVal": "0",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "pause": {
+                "parNewVal": "0",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "remoteCtrValid": {
+                "parNewVal": "0",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "prCode": {
+                "parNewVal": "4",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "delayTime": {
+                "parNewVal": "0",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "doorStatus": {
+                "parNewVal": "0",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "anticrease": {
+                "parNewVal": "1",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "dryTime": {
+                "parNewVal": "0",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            },
+            "dryLevelMgmt": {
+                "parNewVal": "1",
+                "lastUpdate": "1970-01-01T00:00:00.0Z"
+            }
+        }
+    },
+    "activity": {},
+    "commandHistory": {
+        "command": {
+            "ancillaryParameters": {
+                "dryTimeMM": "70",
+                "energyLabel": "0",
+                "functionalId": "7",
+                "programCluster": "traditional",
+                "programFamily": "[hidden|auto]",
+                "programRules": {
+                    "dryLevel": {
+                        "opt3": {
+                            "1": {
+                                "fixedValue": "1",
+                                "typology": "fixed"
+                            }
+                        }
+                    },
+                    "dryTime": {
+                        "dryTimeMM": {
+                            "30": {
+                                "fixedValue": "1",
+                                "typology": "fixed"
+                            },
+                            "45": {
+                                "fixedValue": "2",
+                                "typology": "fixed"
+                            },
+                            "59": {
+                                "fixedValue": "3",
+                                "typology": "fixed"
+                            },
+                            "70": {
+                                "fixedValue": "4",
+                                "typology": "fixed"
+                            },
+                            "80": {
+                                "fixedValue": "5",
+                                "typology": "fixed"
+                            },
+                            "90": {
+                                "fixedValue": "6",
+                                "typology": "fixed"
+                            },
+                            "100": {
+                                "fixedValue": "7",
+                                "typology": "fixed"
+                            },
+                            "110": {
+                                "fixedValue": "8",
+                                "typology": "fixed"
+                            },
+                            "120": {
+                                "fixedValue": "9",
+                                "typology": "fixed"
+                            },
+                            "130": {
+                                "fixedValue": "10",
+                                "typology": "fixed"
+                            },
+                            "140": {
+                                "fixedValue": "11",
+                                "typology": "fixed"
+                            },
+                            "150": {
+                                "fixedValue": "12",
+                                "typology": "fixed"
+                            },
+                            "160": {
+                                "fixedValue": "13",
+                                "typology": "fixed"
+                            },
+                            "170": {
+                                "fixedValue": "14",
+                                "typology": "fixed"
+                            },
+                            "180": {
+                                "fixedValue": "15",
+                                "typology": "fixed"
+                            },
+                            "190": {
+                                "fixedValue": "16",
+                                "typology": "fixed"
+                            },
+                            "200": {
+                                "fixedValue": "17",
+                                "typology": "fixed"
+                            },
+                            "210": {
+                                "fixedValue": "18",
+                                "typology": "fixed"
+                            },
+                            "220": {
+                                "fixedValue": "19",
+                                "typology": "fixed"
+                            }
+                        }
+                    },
+                    "opt3": {
+                        "dryLevel": {
+                            "2|3|4": {
+                                "fixedValue": "0",
+                                "typology": "fixed"
+                            }
+                        }
+                    }
+                },
+                "remoteActionable": "1",
+                "remoteVisible": "1",
+                "suggestedLoadD": "4"
+            },
+            "applianceOptions": {
+                "opt1": "anticrease",
+                "opt2": "dryingManager",
+                "opt3": "bestIroning",
+                "opt4": "hybrid",
+                "opt5": "photoPlasmaStatus"
+            },
+            "applianceType": "TD",
+            "attributes": {
+                "channel": "mobileApp",
+                "energyLabel": "0",
+                "origin": "standardProgram",
+                "prStr": "Mix&Dry"
+            },
+            "commandName": "startProgram",
+            "device": {
+                "appVersion": "2.30.7",
+                "deviceModel": "xxxxx",
+                "mobileId": "1x11xx1x1x1x1x11",
+                "mobileOs": "android",
+                "osVersion": "31"
+            },
+            "macAddress": "xx-xx-xx-xx-xx-xx",
+            "parameters": {
+                "anticrease": "0",
+                "bestIroning": "0",
+                "delayTime": "0",
+                "dryLevel": "3",
+                "dryProgFlag": "1",
+                "dryTime": "0",
+                "dryTimeMM": "125",
+                "dryingManager": "1",
+                "hybrid": "0",
+                "onOffStatus": "1",
+                "operationName": "grDryCHGProg",
+                "prCode": "17",
+                "prPosition": "17",
+                "remainingTimeMM": "125"
+            },
+            "programName": "PROGRAMS.TD.MIX_AND_DRY",
+            "timestamp": "1970-01-01T00:00:00.0Z",
+            "transactionId": "xx-xx-xx-xx-xx-xx_1970-01-01T00:00:00.0Z"
+        },
+        "timestampAccepted": "1970-01-01T00:00:00.0Z",
+        "timestampExecuted": "1970-01-01T00:00:00.0Z"
+    },
+    "lastConnEvent": {
+        "macAddress": "xx-xx-xx-xx-xx-xx",
+        "category": "CONNECTED",
+        "instantTime": "1970-01-01T00:00:00.0Z",
+        "timestampEvent": 0
+    }
+}

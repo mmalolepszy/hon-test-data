@@ -1,0 +1,19 @@
+{
+    "programsCounter": 1,
+    "mostUsedPrograms": [
+        {
+            "programName": "IOT_DRY_BED_LINEN",
+            "prPosition": "3",
+            "prCode": "2",
+            "programType": null,
+            "count": 1
+        }
+    ],
+    "loadingPercentage": [
+        {
+            "max": "0",
+            "date": "1970-01-01T00:00:00.0Z",
+            "current": "0"
+        }
+    ]
+}
