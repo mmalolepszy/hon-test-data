@@ -1,0 +1,95 @@
+{
+    "PK": "xxxx#xx-xxxx-1:x1x111x1-xxx1-x11x-xxxx-x1x11xxx1x11",
+    "applianceId": "xx-xx-xx-xx-xx-xx#1970-01-01T00:00:00.0Z",
+    "applianceModelId": 14408,
+    "applianceStatus": 1,
+    "applianceTypeId": 1,
+    "applianceTypeName": "WM",
+    "attributes": [
+        {
+            "parName": "acuVersion",
+            "parValue": "0.0.0"
+        },
+        {
+            "parName": "chipset",
+            "parValue": "1"
+        },
+        {
+            "parName": "dictionaryId",
+            "parValue": "566"
+        },
+        {
+            "parName": "eppParserSet",
+            "parValue": "1"
+        },
+        {
+            "parName": "fwLabel",
+            "parValue": "iotfw_epp"
+        },
+        {
+            "parName": "idfVersion",
+            "parValue": "4.4.5"
+        },
+        {
+            "parName": "kernelVersion",
+            "parValue": "10.4.3"
+        },
+        {
+            "parName": "lang",
+            "parValue": "it-IT"
+        },
+        {
+            "parName": "uiVersion",
+            "parValue": "24.07.08"
+        }
+    ],
+    "brand": "candy",
+    "code": "XX1XX1X1111",
+    "connectivity": "wifi|ble",
+    "coords": {
+        "lng": 11.1111111,
+        "lat": 11.1111111
+    },
+    "defaultWarrantyYears": 2,
+    "eepromId": 41,
+    "eepromName": "no_eeprom",
+    "enrollmentDate": "1970-01-01T00:00:00.0Z",
+    "firstEnrollment": true,
+    "firstEnrollmentTBC": true,
+    "fwVersion": "5.30.0",
+    "id": 14408,
+    "lastUpdate": "1970-01-01T00:00:00.0Z",
+    "macAddress": "xx-xx-xx-xx-xx-xx",
+    "modelName": "BR 48B6-S",
+    "purchaseDate": "1970-01-01T00:00:00.0Z",
+    "serialNumber": "XX1XX1X1111XXXXX1111",
+    "series": "better",
+    "sfPersonAccountId": "xxxxxxxxxxxxxxxxxx",
+    "SK": "xxx#xx-xx-xx-xx-xx-xx",
+    "sections": {
+        "double_pairing_hidden": true,
+        "inventory": true,
+        "chatbot": true,
+        "demo": true,
+        "statistics_wm_wd_eco_delay": true,
+        "statistics_wm_wd_instant_consumption": true,
+        "statistics_wm_wd_loading_percentage": true,
+        "statistics_wm_wd_temperature_usage": true,
+        "statistics_wm_wd_programs_counter": true,
+        "statistics_wm_wd_most_used_programs": true,
+        "statistics_wm_wd_temperature_trend": true,
+        "enable_new_program_list": true,
+        "enable_new_program_detail": true,
+        "statistics_wm_wd_smart_grid": false,
+        "enable_new_dashboard": false
+    },
+    "topics": {
+        "publish": [],
+        "subscribe": [
+            "$aws/events/presence/disconnected/xx-xx-xx-xx-xx-xx",
+            "$aws/events/presence/connected/xx-xx-xx-xx-xx-xx",
+            "haier/things/xx-xx-xx-xx-xx-xx/event/appliancestatus/update",
+            "haier/things/xx-xx-xx-xx-xx-xx/event/discovery/update"
+        ]
+    }
+}
