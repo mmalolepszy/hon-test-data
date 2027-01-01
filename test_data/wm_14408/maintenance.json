@@ -1,0 +1,22 @@
+{
+    "resultCode": "0",
+    "filterCleaning": {
+        "tot": 100,
+        "count": 48,
+        "remaining": 52,
+        "percentage": 48
+    },
+    "drumCleaning": {
+        "tot": 100,
+        "count": 48,
+        "remaining": 52,
+        "percentage": 48
+    },
+    "drawerCleaning": {
+        "tot": 100,
+        "count": 48,
+        "remaining": 52,
+        "percentage": 48
+    },
+    "lastCheckup": null
+}
