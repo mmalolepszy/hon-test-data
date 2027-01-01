@@ -384,5 +384,161 @@
         "timestampAccepted": "1970-01-01T00:00:00.0Z",
         "timestampExecuted": "1970-01-01T00:00:00.0Z",
         "SK": "xxxXxxxxxx#xxxxxXxxxxxx#1111-11-11X11:11:11.1X"
+    },
+    {
+        "PK": "xxxx#xx-xxxx-1:x11xxx11-11x1-11xx-xxx1-11x1x111xx11#xxx#xx-xx-xx-xx-xx-xx",
+        "SK_Secondary": "xxxXxxxxxx#1111-11-11X11:11:11.1X",
+        "command": {
+            "ancillaryParameters": {
+                "ecoDelayStart": "1",
+                "ecoIndex": "1",
+                "energyLabel": "1",
+                "functionalId": "4",
+                "powerWashPrz": "1",
+                "programCluster": "traditional",
+                "programFamily": "[dashboard|guided|snap|auto|smart]",
+                "programType": "WD",
+                "remainingTime": "160",
+                "remoteActionable": "1",
+                "remoteVisible": "1",
+                "smartLoadingSensor": "1",
+                "soilSensor": "1",
+                "suggestedLoadD": "RL100",
+                "temp": "73",
+                "waterConsumption": "13",
+                "waterEfficiency": "1",
+                "waterSaving": "58"
+            },
+            "applianceOptions": {
+                "opt1": "threeInOne",
+                "opt2": "ecoExpress",
+                "opt3": "halfLoad",
+                "opt4": "extraDry",
+                "opt5": "openDoor",
+                "opt6": "addDish",
+                "opt7": "hygiene",
+                "opt8": "intensive",
+                "opt9": "autoDose"
+            },
+            "applianceType": "DW",
+            "attributes": {
+                "channel": "mobileApp",
+                "energyLabel": "1",
+                "origin": "standardProgram",
+                "prStr": "Smart AI Pro"
+            },
+            "commandName": "startProgram",
+            "device": {
+                "appVersion": "2.32.12",
+                "deviceModel": "sun",
+                "mobileId": "x1xxx11x111111xx",
+                "mobileOs": "android",
+                "osVersion": "37"
+            },
+            "macAddress": "xx-xx-xx-xx-xx-xx",
+            "parameters": {
+                "autoDose": "0",
+                "delayTime": "279",
+                "diverterLevel": "0",
+                "ecoExpress": "0",
+                "extraDry": "0",
+                "halfLoad": "0",
+                "hygiene": "0",
+                "intensive": "0",
+                "onOffStatus": "1",
+                "openDoor": "0",
+                "operationName": "grCHGWash",
+                "opt10": "0",
+                "prCode": "14",
+                "prPosition": "10",
+                "tabStatus": "0",
+                "threeInOne": "0"
+            },
+            "programName": "PROGRAMS.DW.SMART_AI_PRO_SOIL",
+            "timestamp": "1970-01-01T00:00:00.0Z",
+            "transactionId": "xx-xx-xx-xx-xx-xx_1970-01-01T00:00:00.0Z"
+        },
+        "lastUpdate": "1970-01-01T00:00:00.0Z",
+        "timestampAccepted": "1970-01-01T00:00:00.0Z",
+        "timestampExecuted": "1970-01-01T00:00:00.0Z",
+        "SK": "xxxXxxxxxx#xxxxxXxxxxxx#1111-11-11X11:11:11.1X"
+    },
+    {
+        "PK": "xxxx#xx-xxxx-1:x11xxx11-11x1-11xx-xxx1-11x1x111xx11#xxx#xx-xx-xx-xx-xx-xx",
+        "SK_Secondary": "xxxXxxxxxx#1111-11-11X11:11:11.1X",
+        "command": {
+            "ancillaryParameters": {
+                "ecoDelayStart": "1",
+                "ecoIndex": "1",
+                "energyLabel": "1",
+                "functionalId": "4",
+                "powerWashPrz": "1",
+                "programCluster": "traditional",
+                "programFamily": "[dashboard|guided|snap|auto|smart]",
+                "programType": "WD",
+                "remainingTime": "160",
+                "remoteActionable": "1",
+                "remoteVisible": "1",
+                "smartLoadingSensor": "1",
+                "soilSensor": "1",
+                "suggestedLoadD": "RL100",
+                "temp": "73",
+                "waterConsumption": "13",
+                "waterEfficiency": "1",
+                "waterSaving": "58"
+            },
+            "applianceOptions": {
+                "opt1": "threeInOne",
+                "opt2": "ecoExpress",
+                "opt3": "halfLoad",
+                "opt4": "extraDry",
+                "opt5": "openDoor",
+                "opt6": "addDish",
+                "opt7": "hygiene",
+                "opt8": "intensive",
+                "opt9": "autoDose"
+            },
+            "applianceType": "DW",
+            "attributes": {
+                "channel": "mobileApp",
+                "energyLabel": "1",
+                "origin": "favouriteProgram",
+                "prStr": "Smart AI Pro"
+            },
+            "commandName": "startProgram",
+            "device": {
+                "appVersion": "2.32.12",
+                "deviceModel": "sun",
+                "mobileId": "x1xxx11x111111xx",
+                "mobileOs": "android",
+                "osVersion": "37"
+            },
+            "macAddress": "xx-xx-xx-xx-xx-xx",
+            "parameters": {
+                "delayTime": "169",
+                "diverterLevel": "0",
+                "ecoExpress": "0",
+                "extraDry": "0",
+                "halfLoad": "0",
+                "hygiene": "0",
+                "intensive": "0",
+                "onOffStatus": "1",
+                "openDoor": "1",
+                "operationName": "grCHGWash",
+                "opt10": "0",
+                "opt9": "0",
+                "prCode": "14",
+                "prPosition": "1",
+                "tabStatus": "0",
+                "threeInOne": "0"
+            },
+            "programName": "PROGRAMS.DW.SMART_AI_PRO_SOIL",
+            "timestamp": "1970-01-01T00:00:00.0Z",
+            "transactionId": "xx-xx-xx-xx-xx-xx_1970-01-01T00:00:00.0Z"
+        },
+        "lastUpdate": "1970-01-01T00:00:00.0Z",
+        "timestampAccepted": "1970-01-01T00:00:00.0Z",
+        "timestampExecuted": "1970-01-01T00:00:00.0Z",
+        "SK": "xxxXxxxxxx#xxxxxXxxxxxx#1111-11-11X11:11:11.1X"
     }
 ]

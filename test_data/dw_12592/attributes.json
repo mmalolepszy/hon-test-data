@@ -21,11 +21,11 @@
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "temp60to65": {
-                "parNewVal": "74",
+                "parNewVal": "87",
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "machMode": {
-                "parNewVal": "2",
+                "parNewVal": "1",
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "checkUpStatus": {
@@ -37,7 +37,7 @@
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "remoteCtrValid": {
-                "parNewVal": "0",
+                "parNewVal": "1",
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "threeInOne": {
@@ -49,7 +49,7 @@
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "currentCycleTime": {
-                "parNewVal": "3490",
+                "parNewVal": "0",
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "extraDry": {
@@ -57,7 +57,7 @@
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "remainingTimeMM": {
-                "parNewVal": "52",
+                "parNewVal": "235",
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "openDoor": {
@@ -101,15 +101,15 @@
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "program4": {
-                "parNewVal": "32",
+                "parNewVal": "34",
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "program3": {
-                "parNewVal": "169",
+                "parNewVal": "187",
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "program6": {
-                "parNewVal": "44",
+                "parNewVal": "57",
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "program5": {
@@ -141,7 +141,7 @@
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "currentWaterUsed": {
-                "parNewVal": "12.04",
+                "parNewVal": "0.00",
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "program2": {
@@ -153,7 +153,7 @@
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "prCode": {
-                "parNewVal": "10",
+                "parNewVal": "8",
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "program19": {
@@ -161,7 +161,7 @@
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "waterHard": {
-                "parNewVal": "6",
+                "parNewVal": "3",
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "program18": {
@@ -173,7 +173,7 @@
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "prPhase": {
-                "parNewVal": "4",
+                "parNewVal": "0",
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "program16": {
@@ -185,7 +185,7 @@
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "program10": {
-                "parNewVal": "30",
+                "parNewVal": "32",
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "program15": {
@@ -205,7 +205,7 @@
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "temp45to55": {
-                "parNewVal": "42",
+                "parNewVal": "44",
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "lightStatus": {
@@ -225,7 +225,7 @@
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "prPosition": {
-                "parNewVal": "6",
+                "parNewVal": "1",
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "tubLightStatus": {
@@ -253,7 +253,7 @@
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "currentElectricityUsed": {
-                "parNewVal": "1.00800",
+                "parNewVal": "0.00000",
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "saltStatus": {
@@ -261,7 +261,7 @@
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "temp70to75": {
-                "parNewVal": "199",
+                "parNewVal": "219",
                 "lastUpdate": "1970-01-01T00:00:00.0Z"
             },
             "addDishStatus": {
@@ -278,109 +278,77 @@
             }
         }
     },
-    "activity": {
-        "resultCode": "0",
-        "category": "CYCLE",
-        "ttl": 1803367685,
-        "activityExecutionStarted": "1970-01-01 00:00:00",
-        "macAddress": "xx-xx-xx-xx-xx-xx",
-        "attributes": {
-            "prCode": "10",
-            "prPosition": "6",
-            "remainingTimeMM": "103",
-            "remoteCtrValid": "0",
-            "threeInOne": "0",
-            "extraDry": "0",
-            "openDoor": "1",
-            "ecoExpress": "0",
-            "halfLoad": "0",
-            "addDish": "0",
-            "lang": "12",
-            "waterHard": "6",
-            "delayTime": "0",
-            "lastCycleSavingStatus": "0",
-            "programName": "RAPID_59",
-            "functionalId": "15",
-            "powerWashPrz": "1",
-            "programCluster": "traditional",
-            "programFamily": "[dashboard|guided|snap]",
-            "suggestedLoadD": "RL50",
-            "waterEfficiency": "4",
-            "waterSaving": "73",
-            "origin": "dashboard",
-            "channel": "appliance"
-        },
-        "applianceTypeName": "DW",
-        "activityStarted": "1970-01-01T00:00:00.0Z"
-    },
+    "activity": {},
     "commandHistory": {
         "command": {
-            "macAddress": "xx-xx-xx-xx-xx-xx",
-            "commandName": "startProgram",
+            "ancillaryParameters": {
+                "ecoDelayStart": "1",
+                "ecoIndex": "1",
+                "energyLabel": "1",
+                "functionalId": "4",
+                "powerWashPrz": "1",
+                "programCluster": "traditional",
+                "programFamily": "[dashboard|guided|snap|auto|smart]",
+                "programType": "WD",
+                "remainingTime": "160",
+                "remoteActionable": "1",
+                "remoteVisible": "1",
+                "smartLoadingSensor": "1",
+                "soilSensor": "1",
+                "suggestedLoadD": "RL100",
+                "temp": "73",
+                "waterConsumption": "13",
+                "waterEfficiency": "1",
+                "waterSaving": "58"
+            },
             "applianceOptions": {
-                "opt7": "hygiene",
-                "opt8": "intensive",
-                "opt9": "autoDose",
+                "opt1": "threeInOne",
+                "opt2": "ecoExpress",
                 "opt3": "halfLoad",
                 "opt4": "extraDry",
                 "opt5": "openDoor",
                 "opt6": "addDish",
-                "opt1": "threeInOne",
-                "opt2": "ecoExpress"
-            },
-            "programName": "PROGRAMS.DW.IOT_FAIRY_QUICK_CYCLE",
-            "ancillaryParameters": {
-                "ecoIndex": "1.5",
-                "powerWashPrz": "1",
-                "remoteActionable": "1",
-                "programType": "WD",
-                "temp": "65",
-                "waterSaving": "73",
-                "remoteVisible": "1",
-                "suggestedLoadD": "RL50",
-                "energyLabel": "1",
-                "remainingTime": "59",
-                "functionalId": "15",
-                "waterEfficiency": "4",
-                "programCluster": "fairy",
-                "programFamily": "[download|featured]",
-                "waterConsumption": "11"
+                "opt7": "hygiene",
+                "opt8": "intensive",
+                "opt9": "autoDose"
             },
             "applianceType": "DW",
             "attributes": {
-                "prStr": "Fairy Quick",
                 "channel": "mobileApp",
                 "energyLabel": "1",
-                "origin": "standardProgram"
+                "origin": "standardProgram",
+                "prStr": "Smart AI Pro"
             },
+            "commandName": "startProgram",
             "device": {
-                "appVersion": "2.29.7",
+                "appVersion": "2.32.12",
                 "deviceModel": "sun",
-                "osVersion": "36",
                 "mobileId": "x1xxx11x111111xx",
-                "mobileOs": "android"
+                "mobileOs": "android",
+                "osVersion": "37"
             },
+            "macAddress": "xx-xx-xx-xx-xx-xx",
             "parameters": {
-                "threeInOne": "0",
-                "opt10": "0",
-                "operationName": "grCHGWash",
-                "prCode": "10",
-                "diverterLevel": "0",
-                "prPosition": "6",
-                "tabStatus": "0",
-                "dryTime": "0",
-                "extraDry": "0",
-                "hygiene": "0",
                 "autoDose": "0",
+                "delayTime": "279",
+                "diverterLevel": "0",
                 "ecoExpress": "0",
-                "delayTime": "0",
+                "extraDry": "0",
                 "halfLoad": "0",
-                "openDoor": "1",
+                "hygiene": "0",
+                "intensive": "0",
                 "onOffStatus": "1",
-                "intensive": "0"
+                "openDoor": "0",
+                "operationName": "grCHGWash",
+                "opt10": "0",
+                "prCode": "14",
+                "prPosition": "10",
+                "tabStatus": "0",
+                "threeInOne": "0"
             },
-            "transactionId": "xx-xx-xx-xx-xx-xx_1970-01-01T00:00:00.0Z",
-            "timestamp": "1970-01-01T00:00:00.0Z"
+            "programName": "PROGRAMS.DW.SMART_AI_PRO_SOIL",
+            "timestamp": "1970-01-01T00:00:00.0Z",
+            "transactionId": "xx-xx-xx-xx-xx-xx_1970-01-01T00:00:00.0Z"
         },
         "timestampAccepted": "1970-01-01T00:00:00.0Z",
         "timestampExecuted": "1970-01-01T00:00:00.0Z"
@@ -389,6 +357,6 @@
         "macAddress": "xx-xx-xx-xx-xx-xx",
         "category": "CONNECTED",
         "instantTime": "1970-01-01T00:00:00.0Z",
-        "timestampEvent": 1795591676474
+        "timestampEvent": 1798300143617
     }
 }

@@ -1,12 +1,19 @@
 {
     "resultCode": "0",
-    "programsCounter": 329,
+    "programsCounter": 364,
     "mostUsedPrograms": [
         {
-            "count": 139,
+            "count": 157,
             "prCode": "2",
             "prPosition": "3",
             "programName": "PROGRAMS.DW.INTENSIVE",
+            "programType": "D"
+        },
+        {
+            "count": 35,
+            "prCode": "10",
+            "prPosition": "6",
+            "programName": "PROGRAMS.DW.RAPID_59",
             "programType": "D"
         },
         {
@@ -17,10 +24,10 @@
             "programType": "D"
         },
         {
-            "count": 22,
-            "prCode": "10",
-            "prPosition": "6",
-            "programName": "PROGRAMS.DW.RAPID_59",
+            "count": 9,
+            "prCode": "16",
+            "prPosition": "4",
+            "programName": "PROGRAMS.DW.SMART_AI_SOIL",
             "programType": "D"
         },
         {
@@ -29,19 +36,12 @@
             "prCode": "27",
             "prPosition": "16",
             "programName": "PROGRAMS.DW.SMART_AI_RAPID_SOIL"
-        },
-        {
-            "count": 7,
-            "programType": "D",
-            "prCode": "16",
-            "prPosition": "4",
-            "programName": "PROGRAMS.DW.SMART_AI_SOIL"
         }
     ],
     "temperatureUsage": {
-        "temp45to55": 14,
-        "temp60to65": 23,
-        "temp70to75": 63
+        "temp45to55": 13,
+        "temp60to65": 25,
+        "temp70to75": 62
     },
     "loadingPercentage": [
         {

@@ -1,27 +1,27 @@
 {
     "filterCleaning": {
         "tot": 15,
-        "count": 210,
-        "remaining": -195,
-        "percentage": 1400
+        "count": 245,
+        "remaining": -230,
+        "percentage": 1633
     },
     "drawerCleaning": {
         "tot": 100,
-        "count": 210,
-        "remaining": -110,
-        "percentage": 210
+        "count": 245,
+        "remaining": -145,
+        "percentage": 245
     },
     "drumCleaning": {
         "tot": 100,
-        "count": 210,
-        "remaining": -110,
-        "percentage": 210
+        "count": 245,
+        "remaining": -145,
+        "percentage": 245
     },
     "sprayArmsCleaning": {
         "tot": 100,
-        "count": 210,
-        "remaining": -110,
-        "percentage": 210
+        "count": 245,
+        "remaining": -145,
+        "percentage": 245
     },
     "tabs": 0,
     "lastCheckup": null
